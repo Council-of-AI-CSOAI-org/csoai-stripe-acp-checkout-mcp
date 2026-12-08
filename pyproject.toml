@@ -20,8 +20,8 @@ classifiers = [
 dependencies = ["mcp[cli]>=1.3.0"]
 
 [project.urls]
-Homepage = "https://meok.ai/a2a"
-Repository = "https://github.com/CSOAI-ORG/meok-stripe-acp-checkout-mcp"
+Homepage = "https://meok.ai"
+Repository = "https://github.com/Council-of-AI-CSOAI-org/csoai-stripe-acp-checkout-mcp"
 
 [project.scripts]
 meok-stripe-acp-checkout-mcp = "server:main"
